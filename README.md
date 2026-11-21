@@ -164,7 +164,12 @@ Open `http://localhost:3000`.
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Author & Maintainer
 
-Built by the MathBro team.
-If you ship improvements, feel free to open a PR and keep helping students learn math with confidence.
+**Doniyor Musayev**
+- **GitHub:** [@MusayevDoniyor](https://github.com/MusayevDoniyor)
+- **Portfolio:** [doniyorweb.uz](https://doniyorweb.uz)
+- **LinkedIn:** [linkedin.com/in/doniyor-musayev](https://www.linkedin.com/in/doniyor-musayev/)
+- **Telegram:** [@Musayev_Doniyor](https://t.me/Musayev_Doniyor)
+
+Built with ❤️ for students mastering mathematics. Contributions and feedback are warmly welcome!
