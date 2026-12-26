@@ -4,7 +4,7 @@ Finally dropped something I’m genuinely proud of 🚀
 
 I built **MathBro** — an AI-powered math learning web app that helps students solve problems step-by-step, save tricky questions, and track weak areas over time.
 
-🔗 Try it: https://mathbro.doniyorlab.uz/
+🔗 Try it: https://mathbro.doniyorweb.uz/
 
 What it does:
 - 🤖 AI explains math problems step-by-step

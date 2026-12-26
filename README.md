@@ -3,7 +3,7 @@
 MathBro is an AI-powered math learning assistant built with Next.js, Prisma, and PostgreSQL.
 It helps students solve problems step-by-step, track weak areas, save important solutions, and revise formulas in one focused workspace.
 
-🌐 **Live website:** https://mathbro.doniyorlab.uz/
+🌐 **Live website:** https://mathbro.doniyorweb.uz/
 
 ---
 
